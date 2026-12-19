@@ -1,5 +1,7 @@
 # RE-SETI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 An independent proposal by Phil Rail: an AI reanalysis of archival radio SETI data.
 
 Would today's methods find what earlier searches missed? Trust but verify.
@@ -29,3 +31,7 @@ Issues are public. Enabling GitHub Discussions is proposed, not yet turned on. P
 The project page is a static site (`index.html` and `assets/`) published with GitHub Pages from the root of `main`. There is no build step. `.nojekyll` is present so Pages serves the files as they are.
 
 The figures on the page are original drawings. Quantities on those drawings are labeled illustrative unless a public source is linked. The approved proposal text is in `docs/`, unchanged from archive v1.3.
+
+## License
+
+This repository's original work is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX `LicenseRef-MITNC-1.0`). Copyright (c) 2026 re-seti contributors. The bundled Barlow fonts in `assets/fonts/` stay under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
